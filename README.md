@@ -4,8 +4,7 @@ Projeto de visão computacional para detectar o uso de luvas (ou mãos desproteg
 
 ## 📋 Sobre o projeto
 
-O modelo é treinado para identificar 3 classes:
+O modelo é treinado para identificar 2 classes:
 
-- `gloverotation`
-- `paper`
-- `surgical-gloves`
+- `glove`
+- `no glove`    
